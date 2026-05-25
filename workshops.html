@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Workshops | CarServ24 — Verified Car Repair Workshops India</title>
+    <meta name="description" content="Browse 500+ verified car repair workshops on CarServ24. Filter by city, state, rating, and service type. Book online in minutes.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://carserv24.com/workshops.html">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='1' y='3' width='15' height='13' rx='2' fill='%23155dfc'/%3E%3Cpolygon points='16 8 20 8 23 11 23 16 16 16 16 8' fill='%23155dfc'/%3E%3Ccircle cx='5.5' cy='18.5' r='2.5' fill='%23155dfc'/%3E%3Ccircle cx='18.5' cy='18.5' r='2.5' fill='%23155dfc'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+
+<nav class="navbar" id="mainNavbar">
+    <div class="container nav-container">
+        <a href="index.html" class="nav-logo"><img src="assets/logo/logo.png" alt="CarServ24 Logo" style="height:44px;width:auto;display:block;"></a>
+        <ul class="nav-menu"><li><a href="index.html" class="nav-link">Home</a></li><li><a href="about.html" class="nav-link">About</a></li><li><a href="services.html" class="nav-link">Services</a></li><li><a href="workshops.html" class="nav-link active">Workshops</a></li><li><a href="contact.html" class="nav-link">Contact</a></li></ul>
+        <div class="nav-actions"><a href="#" class="btn-nav-login">Login</a><a href="contact.html" class="btn-nav-register">Register Workshop</a></div>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+    <a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a><a href="services.html" class="nav-link">Services</a><a href="workshops.html" class="nav-link active">Workshops</a><a href="contact.html" class="nav-link">Contact</a>
+    <div class="mobile-nav-actions"><a href="#" class="btn btn-outline btn-full">Login</a><a href="contact.html" class="btn btn-primary btn-full">Register Workshop</a></div>
+</div>
+
+<!-- Hero -->
+<section class="page-hero">
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="grid-bg"></div>
+    <div class="container" style="text-align:center;">
+        <span class="section-badge" style="margin-bottom:20px;">Workshops Directory</span>
+        <h1 class="page-hero-title fade-up">Find <span style="background:linear-gradient(135deg,#155dfc,#2563eb);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;">Verified Workshops</span><br>Near You</h1>
+        <p class="page-hero-subtitle fade-up" data-delay="200" style="margin:0 auto;">Browse 500+ verified partner workshops across India, filtered by location, service type, and rating.</p>
+    </div>
+</section>
+
+<!-- Filter -->
+<section class="section" style="padding-top:48px;padding-bottom:0;">
+    <div class="container">
+        <div class="workshops-filter fade-up">
+            <div class="filter-group">
+                <label class="filter-label">City</label>
+                <select class="filter-select" id="filterCity">
+                    <option value="">All Cities</option>
+                    <option value="mumbai">Mumbai</option>
+                    <option value="delhi">Delhi</option>
+                    <option value="bengaluru">Bengaluru</option>
+                    <option value="hyderabad">Hyderabad</option>
+                    <option value="pune">Pune</option>
+                    <option value="chennai">Chennai</option>
+                    <option value="ahmedabad">Ahmedabad</option>
+                    <option value="kolkata">Kolkata</option>
+                    <option value="jaipur">Jaipur</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label class="filter-label">State</label>
+                <select class="filter-select">
+                    <option value="">All States</option>
+                    <option>Maharashtra</option>
+                    <option>Delhi NCR</option>
+                    <option>Karnataka</option>
+                    <option>Telangana</option>
+                    <option>Tamil Nadu</option>
+                    <option>Gujarat</option>
+                    <option>West Bengal</option>
+                    <option>Rajasthan</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label class="filter-label">Rating</label>
+                <select class="filter-select" id="filterRating">
+                    <option value="">Any Rating</option>
+                    <option value="4.5">4.5★ &amp; above</option>
+                    <option value="4">4.0★ &amp; above</option>
+                    <option value="3.5">3.5★ &amp; above</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label class="filter-label">Service Type</label>
+                <select class="filter-select" id="filterType">
+                    <option value="">All Services</option>
+                    <option value="repair">Car Repair</option>
+                    <option value="maintenance">Periodic Maintenance</option>
+                    <option value="pickup">Pickup &amp; Drop</option>
+                    <option value="ac">AC Service</option>
+                    <option value="denting">Denting &amp; Painting</option>
+                </select>
+            </div>
+            <button class="btn btn-primary" id="filterBtn" style="flex-shrink:0;white-space:nowrap;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                Search
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Workshops Grid -->
+<section class="section" style="padding-top:40px;">
+    <div class="container">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:32px;flex-wrap:wrap;gap:12px;">
+            <div style="font-size:15px;color:var(--text-muted);">Showing <strong style="color:var(--text-primary);">9</strong> workshops</div>
+            <div style="display:flex;gap:8px;">
+                <button class="btn btn-ghost btn-sm" style="font-size:12px;">Sort: Rating ▼</button>
+            </div>
+        </div>
+
+        <div class="workshops-grid">
+            <!-- W1 -->
+            <div class="workshop-card-wrap"><div class="workshop-card fade-up" data-city="mumbai" data-rating="4.9" data-type="repair">
+                <div class="workshop-card-top"><div class="workshop-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+                <div class="workshop-info"><div class="workshop-name">AutoCare Pro</div><div class="workshop-location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Andheri West, Mumbai</div>
+                <div class="workshop-rating"><div class="rating-stars-sm"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><span class="rating-value">4.9</span><span class="rating-count">(324)</span></div></div>
+                <span class="workshop-verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Verified</span></div>
+                <div class="workshop-card-body"><div class="workshop-tags"><span class="workshop-tag">Car Repair</span><span class="workshop-tag">AC Service</span><span class="workshop-tag">Maintenance</span></div></div>
+                <div class="workshop-card-footer"><span style="font-size:13px;color:#94a3b8;">From <strong style="color:#155dfc">₹499</strong></span><a href="#" class="btn btn-ghost btn-sm">View Profile</a></div>
+            </div></div>
+
+            <!-- W2 -->
+            <div class="workshop-card-wrap"><div class="workshop-card fade-up" data-delay="100" data-city="bengaluru" data-rating="4.8" data-type="pickup">
+                <div class="workshop-card-top"><div class="workshop-logo" style="background:linear-gradient(135deg,rgba(16,185,129,0.2),rgba(16,185,129,0.05));border-color:rgba(16,185,129,0.25)"><svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+                <div class="workshop-info"><div class="workshop-name">SpeedFix Garage</div><div class="workshop-location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Koramangala, Bengaluru</div>
+                <div class="workshop-rating"><div class="rating-stars-sm"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><span class="rating-value">4.8</span><span class="rating-count">(198)</span></div></div>
+                <span class="workshop-verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Verified</span></div>
+                <div class="workshop-card-body"><div class="workshop-tags"><span class="workshop-tag">Pickup &amp; Drop</span><span class="workshop-tag">Denting</span><span class="workshop-tag">Alignment</span></div></div>
+                <div class="workshop-card-footer"><span style="font-size:13px;color:#94a3b8;">From <strong style="color:#155dfc">₹699</strong></span><a href="#" class="btn btn-ghost btn-sm">View Profile</a></div>
+            </div></div>
+
+            <!-- W3 -->
+            <div class="workshop-card-wrap"><div class="workshop-card fade-up" data-delay="200" data-city="hyderabad" data-rating="4.7" data-type="repair">
+                <div class="workshop-card-top"><div class="workshop-logo" style="background:linear-gradient(135deg,rgba(245,158,11,0.2),rgba(245,158,11,0.05));border-color:rgba(245,158,11,0.25)"><svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93A10 10 0 014.93 19.07"/></svg></div>
+                <div class="workshop-info"><div class="workshop-name">TechDrive Service</div><div class="workshop-location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Banjara Hills, Hyderabad</div>
+                <div class="workshop-rating"><div class="rating-stars-sm"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><span class="rating-value">4.7</span><span class="rating-count">(256)</span></div></div>
+                <span class="workshop-verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Verified</span></div>
+                <div class="workshop-card-body"><div class="workshop-tags"><span class="workshop-tag">Engine Repair</span><span class="workshop-tag">Suspension</span><span class="workshop-tag">Diagnostics</span></div></div>
+                <div class="workshop-card-footer"><span style="font-size:13px;color:#94a3b8;">From <strong style="color:#155dfc">₹599</strong></span><a href="#" class="btn btn-ghost btn-sm">View Profile</a></div>
+            </div></div>
+
+            <!-- W4 -->
+            <div class="workshop-card-wrap"><div class="workshop-card fade-up" data-delay="100" data-city="pune" data-rating="4.9" data-type="maintenance">
+                <div class="workshop-card-top"><div class="workshop-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+                <div class="workshop-info"><div class="workshop-name">PrimeCare Motors</div><div class="workshop-location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Baner, Pune</div>
+                <div class="workshop-rating"><div class="rating-stars-sm"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><span class="rating-value">4.9</span><span class="rating-count">(412)</span></div></div>
+                <span class="workshop-verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Verified</span></div>
+                <div class="workshop-card-body"><div class="workshop-tags"><span class="workshop-tag">Maintenance</span><span class="workshop-tag">Oil Change</span><span class="workshop-tag">Tyres</span></div></div>
+                <div class="workshop-card-footer"><span style="font-size:13px;color:#94a3b8;">From <strong style="color:#155dfc">₹399</strong></span><a href="#" class="btn btn-ghost btn-sm">View Profile</a></div>
+            </div></div>
+
+            <!-- W5 -->
+            <div class="workshop-card-wrap"><div class="workshop-card fade-up" data-delay="200" data-city="delhi" data-rating="4.6" data-type="ac">
+                <div class="workshop-card-top"><div class="workshop-logo" style="background:linear-gradient(135deg,rgba(139,92,246,0.2),rgba(139,92,246,0.05));border-color:rgba(139,92,246,0.25)"><svg viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                <div class="workshop-info"><div class="workshop-name">CoolBreeze Auto</div><div class="workshop-location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Dwarka, New Delhi</div>
+                <div class="workshop-rating"><div class="rating-stars-sm"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><span class="rating-value">4.6</span><span class="rating-count">(177)</span></div></div>
+                <span class="workshop-verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Verified</span></div>
+                <div class="workshop-card-body"><div class="workshop-tags"><span class="workshop-tag">AC Service</span><span class="workshop-tag">Gas Refill</span><span class="workshop-tag">Interior</span></div></div>
+                <div class="workshop-card-footer"><span style="font-size:13px;color:#94a3b8;">From <strong style="color:#155dfc">₹799</strong></span><a href="#" class="btn btn-ghost btn-sm">View Profile</a></div>
+            </div></div>
+
+            <!-- W6 -->
+            <div class="workshop-card-wrap"><div class="workshop-card fade-up" data-delay="300" data-city="chennai" data-rating="4.8" data-type="denting">
+                <div class="workshop-card-top"><div class="workshop-logo" style="background:linear-gradient(135deg,rgba(239,68,68,0.2),rgba(239,68,68,0.05));border-color:rgba(239,68,68,0.25)"><svg viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+                <div class="workshop-info"><div class="workshop-name">LuxeFinish Garage</div><div class="workshop-location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>T. Nagar, Chennai</div>
+                <div class="workshop-rating"><div class="rating-stars-sm"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><span class="rating-value">4.8</span><span class="rating-count">(301)</span></div></div>
+                <span class="workshop-verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Verified</span></div>
+                <div class="workshop-card-body"><div class="workshop-tags"><span class="workshop-tag">Denting</span><span class="workshop-tag">Painting</span><span class="workshop-tag">Detailing</span></div></div>
+                <div class="workshop-card-footer"><span style="font-size:13px;color:#94a3b8;">From <strong style="color:#155dfc">₹1,200</strong></span><a href="#" class="btn btn-ghost btn-sm">View Profile</a></div>
+            </div></div>
+
+            <!-- W7 -->
+            <div class="workshop-card-wrap"><div class="workshop-card fade-up" data-city="ahmedabad" data-rating="4.7" data-type="repair">
+                <div class="workshop-card-top"><div class="workshop-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg></div>
+                <div class="workshop-info"><div class="workshop-name">RapidFix Center</div><div class="workshop-location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>SG Highway, Ahmedabad</div>
+                <div class="workshop-rating"><div class="rating-stars-sm"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><span class="rating-value">4.7</span><span class="rating-count">(143)</span></div></div>
+                <span class="workshop-verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Verified</span></div>
+                <div class="workshop-card-body"><div class="workshop-tags"><span class="workshop-tag">Full Repair</span><span class="workshop-tag">Transmission</span><span class="workshop-tag">Brakes</span></div></div>
+                <div class="workshop-card-footer"><span style="font-size:13px;color:#94a3b8;">From <strong style="color:#155dfc">₹549</strong></span><a href="#" class="btn btn-ghost btn-sm">View Profile</a></div>
+            </div></div>
+
+            <!-- W8 -->
+            <div class="workshop-card-wrap"><div class="workshop-card fade-up" data-delay="100" data-city="kolkata" data-rating="4.5" data-type="maintenance">
+                <div class="workshop-card-top"><div class="workshop-logo" style="background:linear-gradient(135deg,rgba(16,185,129,0.15),rgba(16,185,129,0.03));border-color:rgba(16,185,129,0.2)"><svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                <div class="workshop-info"><div class="workshop-name">SafeDrive Workshop</div><div class="workshop-location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Salt Lake, Kolkata</div>
+                <div class="workshop-rating"><div class="rating-stars-sm"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><span class="rating-value">4.5</span><span class="rating-count">(89)</span></div></div>
+                <span class="workshop-verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Verified</span></div>
+                <div class="workshop-card-body"><div class="workshop-tags"><span class="workshop-tag">Maintenance</span><span class="workshop-tag">Oil Change</span><span class="workshop-tag">Inspection</span></div></div>
+                <div class="workshop-card-footer"><span style="font-size:13px;color:#94a3b8;">From <strong style="color:#155dfc">₹449</strong></span><a href="#" class="btn btn-ghost btn-sm">View Profile</a></div>
+            </div></div>
+
+            <!-- W9 -->
+            <div class="workshop-card-wrap"><div class="workshop-card fade-up" data-delay="200" data-city="jaipur" data-rating="4.8" data-type="repair">
+                <div class="workshop-card-top"><div class="workshop-logo" style="background:linear-gradient(135deg,rgba(245,158,11,0.15),rgba(245,158,11,0.03));border-color:rgba(245,158,11,0.2)"><svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+                <div class="workshop-info"><div class="workshop-name">GoldStar Motors</div><div class="workshop-location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Vaishali Nagar, Jaipur</div>
+                <div class="workshop-rating"><div class="rating-stars-sm"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><span class="rating-value">4.8</span><span class="rating-count">(221)</span></div></div>
+                <span class="workshop-verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Verified</span></div>
+                <div class="workshop-card-body"><div class="workshop-tags"><span class="workshop-tag">Full Service</span><span class="workshop-tag">Pickup Drop</span><span class="workshop-tag">CNG</span></div></div>
+                <div class="workshop-card-footer"><span style="font-size:13px;color:#94a3b8;">From <strong style="color:#155dfc">₹649</strong></span><a href="#" class="btn btn-ghost btn-sm">View Profile</a></div>
+            </div></div>
+        </div>
+
+        <!-- Partner CTA -->
+        <div style="margin-top:64px;">
+            <div class="cta-banner">
+                <h2 class="cta-title" style="font-size:32px;">Own a Workshop?<br>Join CarServ24 Today</h2>
+                <p class="cta-subtitle">Get listed among 500+ verified workshops and start receiving bookings.</p>
+                <div class="cta-btns"><a href="contact.html" class="btn btn-primary btn-lg">Register Your Workshop</a></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <!-- Brand -->
+            <div class="footer-brand-col">
+                <div class="footer-logo">
+                    <img src="assets/logo/logo.png" alt="CarServ24 Logo" style="height:40px;width:auto;display:block;">
+                </div>
+                <p class="footer-desc">India's trusted automotive marketplace connecting vehicle owners with verified repair workshops across the nation.</p>
+                <div class="footer-badges">
+                    <span class="footer-badge">🇮🇳 Made in India</span>
+                    <span class="footer-badge">Founded 2026</span>
+                </div>
+                <div class="footer-socials">
+                    <a href="#" class="footer-social-link" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+                    </a>
+                    <a href="#" class="footer-social-link" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                    <a href="#" class="footer-social-link" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" class="footer-social-link" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <div>
+                <div class="footer-col-title">Navigation</div>
+                <div class="footer-links">
+                    <a href="index.html" class="footer-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>Home</a>
+                    <a href="about.html" class="footer-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>About Us</a>
+                    <a href="services.html" class="footer-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>Services</a>
+                    <a href="workshops.html" class="footer-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>Workshops</a>
+                    <a href="contact.html" class="footer-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>Contact Us</a>
+                </div>
+            </div>
+
+            <!-- Legal -->
+            <div>
+                <div class="footer-col-title">Legal</div>
+                <div class="footer-links">
+                    <a href="privacy.html" class="footer-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>Privacy Policy</a>
+                    <a href="terms.html" class="footer-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>Terms &amp; Conditions</a>
+                </div>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <div class="footer-col-title">Contact Us</div>
+                <div class="footer-contact-item">
+                    <div class="footer-contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.08 6.08l1.28-1.28a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0121.68 15l.24 1.92z"/></svg></div>
+                    <div class="footer-contact-text">
+                        <span class="footer-contact-label">Phone</span>
+                        <span class="footer-contact-value">+91 89057 64039</span>
+                    </div>
+                </div>
+                <div class="footer-contact-item">
+                    <div class="footer-contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+                    <div class="footer-contact-text">
+                        <span class="footer-contact-label">Email</span>
+                        <span class="footer-contact-value">support@carserv24.com</span>
+                    </div>
+                </div>
+                <div class="footer-contact-item">
+                    <div class="footer-contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                    <div class="footer-contact-text">
+                        <span class="footer-contact-label">Address</span>
+                        <span class="footer-contact-value">Rynoex Softech PVT LTD<br>Office No 2,3, 1st Floor, Near Orchid Mall,<br>Renwal Road, Chomu, Jaipur,<br>Rajasthan - 303702</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <p class="footer-copyright">
+                &copy; 2026 CarServ24. All Rights Reserved. Powered by <a href="http://www.rynoex.com">Rynoex Softech PVT LTD</a>
+            </p>
+            <div class="footer-bottom-links">
+                <a href="privacy.html" class="footer-bottom-link">Privacy</a>
+                <a href="terms.html" class="footer-bottom-link">Terms</a>
+                <a href="contact.html" class="footer-bottom-link">Support</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
