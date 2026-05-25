@@ -1248,6 +1248,26 @@
     opacity: 0.6;
 }
 
+/* Helper Responsive Grid Classes */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    margin-bottom: 80px;
+}
+
+.card-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
 /* ──────────────────────────────────────────────────
    RESPONSIVE
 ────────────────────────────────────────────────── */
@@ -1257,6 +1277,7 @@
     .process-steps { grid-template-columns: repeat(2, 1fr); }
     .split-section { grid-template-columns: 1fr; gap: 48px; }
     .split-section.reverse { direction: ltr; }
+    .blog-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 768px) {
@@ -1268,6 +1289,8 @@
     .testimonial-slide { padding: 32px 24px; }
     .testimonial-text { font-size: 15px; }
     .split-title { font-size: 26px; }
+    .blog-grid { grid-template-columns: 1fr; }
+    .mission-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 480px) {
@@ -1275,4 +1298,25 @@
     .stat-card { padding: 24px 16px; }
     .btn-lg { padding: 14px 24px; font-size: 15px; }
     .platform-grid { grid-template-columns: 1fr; }
+    .card-stats-grid { grid-template-columns: 1fr; }
+    
+    /* Workshop Card mobile responsiveness overrides */
+    .workshop-card-top {
+        padding: 20px 20px 14px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        position: relative;
+    }
+    .workshop-verified-badge {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+    }
+    .workshop-card-body {
+        padding: 0 20px 14px;
+    }
+    .workshop-card-footer {
+        padding: 12px 20px 20px;
+    }
 }
